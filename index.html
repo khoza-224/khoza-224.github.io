@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Sanele Khoza, Systems Development student building PHP and MySQL web applications.">
+  <title>Sanele Khoza | Systems Developer Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: Arial, Helvetica, sans-serif; background: #f5f7fa; color: #222; line-height: 1.6; }
+    nav { background: #1f2a44; padding: 14px 20px; text-align: center; position: sticky; top: 0; z-index: 10; }
+    nav a { color: #cfd6e6; text-decoration: none; margin: 0 12px; font-size: 0.95rem; }
+    nav a:hover { color: #fff; }
+    header { background: #1f2a44; color: #fff; padding: 70px 20px 60px; text-align: center; }
+    header h1 { font-size: 2.4rem; margin-bottom: 8px; }
+    header .role { color: #9db8ff; font-size: 1.1rem; margin-bottom: 14px; }
+    header p { max-width: 620px; margin: 0 auto 24px; color: #cfd6e6; }
+    .btn { display: inline-block; margin: 5px; padding: 10px 20px; background: #3d7eff; color: #fff; text-decoration: none; border-radius: 6px; font-weight: bold; }
+    .btn:hover { background: #2a63d6; }
+    .btn.outline { background: transparent; border: 2px solid #3d7eff; }
+    section { max-width: 1050px; margin: 0 auto; padding: 50px 20px; }
+    h2 { margin-bottom: 24px; color: #1f2a44; border-bottom: 3px solid #3d7eff; display: inline-block; padding-bottom: 4px; }
+    .skills span { display: inline-block; background: #e3ebff; color: #1f2a44; padding: 7px 16px; margin: 5px; border-radius: 20px; font-size: 0.9rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+    .card { background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,0.08); display: flex; flex-direction: column; }
+    .card img { width: 100%; height: 180px; object-fit: cover; object-position: top; background: #e3ebff; }
+    .card .body { padding: 20px; flex: 1; display: flex; flex-direction: column; }
+    .card h3 { margin-bottom: 8px; color: #1f2a44; }
+    .card p { font-size: 0.95rem; margin-bottom: 10px; }
+    .tech { font-size: 0.8rem; color: #555; margin-bottom: 14px; }
+    .card .links { margin-top: auto; }
+    .card .links a { color: #3d7eff; text-decoration: none; font-weight: bold; margin-right: 14px; }
+    .card .links a:hover { text-decoration: underline; }
+    .contact { text-align: center; }
+    footer { text-align: center; padding: 24px; color: #777; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header>
+    <h1>Sanele Khoza</h1>
+    <div class="role">Systems Developer | PHP &amp; MySQL</div>
+    <p>Final-year Systems Development student at Boston City Campus. I build web applications from the database up, and I am looking for a junior developer or internship opportunity.</p>
+    <a class="btn" href="#projects">View My Projects</a>
+    <a class="btn outline" href="https://github.com/khoza-224">GitHub</a>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Over three years of study I have built booking systems, record-management systems and web applications using PHP, MySQL, JavaScript, HTML and CSS. My projects include secure login, role-based access, password hashing, admin dashboards and reports. I enjoy turning real-world problems into working software, and I am working towards becoming a full back-end web developer.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <span>PHP</span><span>MySQL</span><span>HTML5</span><span>CSS3</span>
+      <span>JavaScript</span><span>Node.js</span><span>PDO &amp; Prepared Statements</span>
+      <span>Database Design (3NF)</span><span>Git &amp; GitHub</span><span>VS Code</span>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="grid">
+
+      <div class="card">
+        <img src="images/glowwell/home.png" alt="GlowWell Beauty Clinic screenshot" onerror="this.style.display='none'">
+        <div class="body">
+          <h3>GlowWell Beauty Clinic System</h3>
+          <p>Booking and management system for a beauty clinic with online appointments, staff schedules, an admin dashboard and reports.</p>
+          <div class="tech">PHP · MySQL · HTML · CSS · JavaScript</div>
+          <div class="links">
+            <a href="https://github.com/khoza-224/glowwell">Code</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="images/tutoring/booking.png" alt="Tutoring Booking System screenshot" onerror="this.style.display='none'">
+        <div class="body">
+          <h3>Tutoring Booking &amp; Student Management</h3>
+          <p>Lets students book tutoring sessions for Mathematics and Data Science, with role-based access, password hashing and SQL injection protection.</p>
+          <div class="tech">PHP · MySQL · HTML5 · CSS3 · JavaScript</div>
+          <div class="links">
+            <a href="https://github.com/khoza-224/tutoring">Code</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Add more projects: copy one card block above and change the text and links. -->
+
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p style="margin-bottom:18px;">I am open to junior developer and internship opportunities.</p>
+    <a class="btn" href="mailto:sanelesamkelo224@gmail.com">Email Me</a>
+    <a class="btn outline" href="https://www.linkedin.com/in/sanele-samkelo-5a2a75446">LinkedIn</a>
+    <a class="btn outline" href="https://github.com/khoza-224">GitHub</a>
+  </section>
+
+  <footer>&copy; 2026 Sanele Khoza. Built with HTML and CSS.</footer>
+
+</body>
+</html>
